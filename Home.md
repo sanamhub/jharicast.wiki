@@ -5,7 +5,9 @@ per day, from global models and official Nepali warnings, in .NET.
 > and the District Administration Office. Jharicast never says a route is safe: its best answer,
 > `Pass`, means only that none of your rules is broken.
 
-**Status: in development.** Nothing is on nuget.org yet. The examples on these pages are from the
+**Status: alpha.** `Jharicast`, `Jharicast.Fetch`, `Jharicast.OpenMeteo` and `Jharicast.Routing` are on
+nuget.org as 0.1.0-alpha.2 (`dotnet add package Jharicast --prerelease`). `Jharicast.Nepal` and
+`Jharicast.Cli` wait for the agencies' permission. The examples on these pages are from the
 repository's tests and README, at the current `main`.
 
 ## What it answers
